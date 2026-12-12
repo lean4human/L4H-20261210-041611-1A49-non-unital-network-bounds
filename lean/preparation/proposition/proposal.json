@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The quantifier ranges over all real triples $(t,\\lambda_1,\\lambda_3)$ satisfying Eq. (6), including $t=0$ and equality at the bounds. The parameters have the same names as the entries in Eq. (5).",
+      "id": "real-parameters",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ t l1 l3 : ℝ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\n\\begin{aligned}\n|\\lambda_1| &\\le 1,\\\\\n|\\lambda_3|+|t| &\\le 1,\\\\\n\\lambda_1^2+t^2 &\\le (1-|\\lambda_3|)^2.\n\\end{aligned}\n$$",
+      "id": "three-constraints",
+      "lean_fragment": "    |l1| ≤ 1 →\n    |l3| + |t| ≤ 1 →\n    l1 ^ 2 + t ^ 2 ≤ (1 - |l3|) ^ 2 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(|t|+|\\lambda_3|)^2+\\lambda_1^2 &\\le 1,\\\\",
+      "id": "quadratic-bound",
+      "lean_fragment": "    (|t| + |l3|) ^ 2 + l1 ^ 2 ≤ 1 ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2t^2\\lambda_1^2+\\lambda_1^4+(|t|+|\\lambda_3|)^4 &\\le 1.",
+      "id": "quartic-bound",
+      "lean_fragment": "      2 * t ^ 2 * l1 ^ 2 + l1 ^ 4 + (|t| + |l3|) ^ 4 ≤ 1",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement quantifies over every real triple of translation and diagonal parameters, including zero translation and equality at the bounds. It states that the three hypotheses jointly imply both the quadratic bound and the quartic bound. The paper applies these bounds to its stated linear network criterion when the channel is used at least once and at most twice as many times as there are sources.",
+      "credit": "Kaushiki Mukherjee and Nirman Ganguly identify the parameter implication and prove the linear network criterion in Theorem Three. The cited Trureturing declaration proves the parameter implication for every real triple subject to the three constraints.",
+      "motivation": "The paper asks whether its three channel parameter constraints guarantee the two bounds used in its linear network criterion. A proof answers the parameter question that the authors left open immediately before Conjecture One.",
+      "statement": "Immediately before Conjecture 1, Mukherjee and Ganguly observe that the parameter constraints for their non-unital single-qubit channel family appear to imply the two sufficient bounds in Theorem 3. Let $t,\\lambda_1,\\lambda_3\\in\\mathbb{R}$ satisfy the three inequalities in Eq. (6).\n\n$$\n\\begin{aligned}\n|\\lambda_1| &\\le 1,\\\\\n|\\lambda_3|+|t| &\\le 1,\\\\\n\\lambda_1^2+t^2 &\\le (1-|\\lambda_3|)^2.\n\\end{aligned}\n$$\n\nDo both inequalities in Eq. (38) then hold?\n\n$$\n\\begin{aligned}\n(|t|+|\\lambda_3|)^2+\\lambda_1^2 &\\le 1,\\\\\n2t^2\\lambda_1^2+\\lambda_1^4+(|t|+|\\lambda_3|)^4 &\\le 1.\n\\end{aligned}\n$$",
+      "title": "The non-unital channel parameter bounds behind Mukherjee–Ganguly Conjecture 1"
+    },
+    "zh": {
+      "contribution": "形式化命题覆盖所有实数参数三元组，包括零平移和边界取等。三个假设共同推出二次界和四次界。原论文在线性网络中用两条界推导信道判据，使用次数至少为一次，至多为信源数的两倍。",
+      "credit": "Kaushiki Mukherjee 和 Nirman Ganguly 提出参数蕴含，并在定理三证明线性网络判据。引文中的 Trureturing 固定声明证明三个约束对任意实数参数三元组都推出两条界。",
+      "motivation": "原论文在猜想一之前提出，三个信道参数约束似乎足以保证线性网络判据所需的两条界，并明确留下这个蕴含的证明。",
+      "statement": "Mukherjee 与 Ganguly 在提出猜想 1 前观察到，文中非保幺单量子比特信道族的参数约束似乎蕴含定理 3 给出的两条充分条件。设 $t,\\lambda_1,\\lambda_3\\in\\mathbb{R}$ 满足式 (6) 的三个不等式。\n\n$$\n\\begin{aligned}\n|\\lambda_1| &\\le 1,\\\\\n|\\lambda_3|+|t| &\\le 1,\\\\\n\\lambda_1^2+t^2 &\\le (1-|\\lambda_3|)^2.\n\\end{aligned}\n$$\n\n式 (38) 的下列两个不等式是否同时成立？\n\n$$\n\\begin{aligned}\n(|t|+|\\lambda_3|)^2+\\lambda_1^2 &\\le 1,\\\\\n2t^2\\lambda_1^2+\\lambda_1^4+(|t|+|\\lambda_3|)^4 &\\le 1.\n\\end{aligned}\n$$",
+      "title": "Mukherjee–Ganguly 猜想一前的非保幺信道参数蕴含"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-041611-1A49-non-unital-network-bounds",
+  "review_scope": {
+    "boundary_cases": "All inequalities in the hypotheses and conclusion are non-strict. The real domain includes zero translation and both signs of each coordinate.",
+    "correspondence": {
+      "conclusion": "The two inequalities of Equation Thirty-Eight are joined by conjunction. They give a quadratic bound and a quartic bound, each with right-hand side one.",
+      "correspondence": "The hypotheses all precede the conjunction in the implication. Each parameter, absolute value, exponent, factor, and inequality matches the frozen statement and the paper.",
+      "definitions": "The three real parameters are the scalar translation and the first and third diagonal entries of the matrix in Equation Five. Absolute values and powers are the usual real operations.",
+      "hypotheses": "The three hypotheses are the three non-strict inequalities in Equation Six. They bound the first diagonal magnitude, the sum of magnitudes, and the sum of squares.",
+      "reviewer": "site-review-yICnMwrUP30lv0qGZOMvKpgc7SSMTx4LXHlcs3ua69E",
+      "scope": "The target formalizes the original authors’ parameter question. Theorem Three of the paper gives the channel statement relative to Equation Eleven in its linear network with a positive number of uses up to twice the source count.",
+      "source_statement": "The authors explicitly leave the implication from the parameter region in Equation Six to both bounds in Equation Thirty-Eight unproved in the Examples paragraph before Conjecture One."
+    },
+    "dependencies": "The target uses the ordinary real operations supplied by Mathlib. The cited fixed Trureturing declaration supplies the proof of the complete parameter implication.",
+    "domains": "The real quantifier ranges over the translation and the first and third real diagonal parameters of the scalar comparison in the source.",
+    "nonvacuity": "Setting every coordinate to zero gives an admissible triple. The paper also exhibits the positive triple with each coordinate one fifth.",
+    "preparer": "site-publication-7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
+    "reviewer": "site-review-yICnMwrUP30lv0qGZOMvKpgc7SSMTx4LXHlcs3ua69E",
+    "source_sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d",
+    "target_digest": "b53db9f15ebac410871604b09e7ed596fa51ae96dc03bfea32189bed8aa84be3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Kaushiki Mukherjee",
+      "Nirman Ganguly"
+    ],
+    "locator": "Page 12, Examples subsection under Non Unital Channels. The paragraph immediately before Conjecture One explicitly leaves the parameter implication unproved. The three hypotheses are in Equation Six on page 3 and the two bounds are in Equation Thirty-Eight of Theorem Three on page 12.",
+    "path": "README.md",
+    "prior_credit": "Kaushiki Mukherjee and Nirman Ganguly state the unproved parameter implication immediately before Conjecture One and prove the linear-network criterion in Theorem Three. The cited fixed Trureturing formalization proves that the three constraints imply both bounds for all real triples. The channel application uses Theorem Three of the preprint.",
+    "revision": "7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
+    "sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d"
+  },
+  "source_digest": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d",
+  "sources": {
+    "README.md": {
+      "sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ t l1 l3 : ℝ,\n    |l1| ≤ 1 →\n    |l3| + |t| ≤ 1 →\n    l1 ^ 2 + t ^ 2 ≤ (1 - |l3|) ^ 2 →\n    (|t| + |l3|) ^ 2 + l1 ^ 2 ≤ 1 ∧\n      2 * t ^ 2 * l1 ^ 2 + l1 ^ 4 + (|t| + |l3|) ^ 4 ≤ 1\n",
+    "state": "preparing",
+    "target_digest": "b53db9f15ebac410871604b09e7ed596fa51ae96dc03bfea32189bed8aa84be3"
+  },
+  "target_id": "proposition"
+}
