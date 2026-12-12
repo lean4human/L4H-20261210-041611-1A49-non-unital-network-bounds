@@ -16,12 +16,12 @@
         "en": {
           "statement": "Immediately before Conjecture 1, Mukherjee and Ganguly observe that the parameter constraints for their non-unital single-qubit channel family appear to imply the two sufficient bounds in Theorem 3. Let $t,\\lambda_1,\\lambda_3\\in\\mathbb{R}$ satisfy the three inequalities in Eq. (6).\n\n$$\n\\begin{aligned}\n|\\lambda_1| &\\le 1,\\\\\n|\\lambda_3|+|t| &\\le 1,\\\\\n\\lambda_1^2+t^2 &\\le (1-|\\lambda_3|)^2.\n\\end{aligned}\n$$\n\nDo both inequalities in Eq. (38) then hold?\n\n$$\n\\begin{aligned}\n(|t|+|\\lambda_3|)^2+\\lambda_1^2 &\\le 1,\\\\\n2t^2\\lambda_1^2+\\lambda_1^4+(|t|+|\\lambda_3|)^4 &\\le 1.\n\\end{aligned}\n$$",
           "title": "The non-unital channel parameter bounds behind Mukherjee–Ganguly Conjecture 1",
-          "value": "The implication shows that the parameter test of Eq. (38) is automatic under Eq. (6). For the specified channel family, Theorem 3 then rules out a violation of the linear-network inequality Eq. (11) in the paper’s setting $0<k\\le 2n$."
+          "value": "The parameter constraints in Equation Six imply both bounds in Equation Thirty-Eight. For the specified channel family in the paper’s linear network, Theorem Three then shows that the output correlations satisfy the inequality in Equation Eleven when the channel is used at least once and at most twice as many times as there are sources."
         },
         "zh": {
           "statement": "Mukherjee 与 Ganguly 在提出猜想 1 前观察到，文中非保幺单量子比特信道族的参数约束似乎蕴含定理 3 给出的两条充分条件。设 $t,\\lambda_1,\\lambda_3\\in\\mathbb{R}$ 满足式 (6) 的三个不等式。\n\n$$\n\\begin{aligned}\n|\\lambda_1| &\\le 1,\\\\\n|\\lambda_3|+|t| &\\le 1,\\\\\n\\lambda_1^2+t^2 &\\le (1-|\\lambda_3|)^2.\n\\end{aligned}\n$$\n\n式 (38) 的下列两个不等式是否同时成立？\n\n$$\n\\begin{aligned}\n(|t|+|\\lambda_3|)^2+\\lambda_1^2 &\\le 1,\\\\\n2t^2\\lambda_1^2+\\lambda_1^4+(|t|+|\\lambda_3|)^4 &\\le 1.\n\\end{aligned}\n$$",
-          "title": "Mukherjee–Ganguly 猜想 1 的非保幺量子信道参数界",
-          "value": "该蕴含说明式 (6) 的参数约束已足以保证式 (38) 的两条界。对文中指定的信道族，在 $0<k\\le 2n$ 的使用情形下，结合定理 3 可知输出关联不会违反线性网络不等式 (11)。"
+          "title": "Mukherjee–Ganguly 猜想一前的非保幺信道参数蕴含",
+          "value": "第六式的参数约束蕴含第三十八式的两条界。对文中指定的信道族，在该线性网络中，若信道至少使用一次且至多使用信源数的两倍，定理三表明输出关联满足第十一式的不等式。"
         }
       },
       "source": {
@@ -29,11 +29,11 @@
           "Kaushiki Mukherjee",
           "Nirman Ganguly"
         ],
-        "locator": "§IV.B.1, p. 12, Conjecture 1 and the paragraph immediately preceding it, beginning “Comparing Eq.(38) with that of the conditions provided by Eq.(6)”. The hypotheses are in §II.B, p. 3, Eq. (6), and the two bounds are in §IV.B, p. 12, Theorem 3, Eq. (38).",
+        "locator": "Page 12, Examples subsection under Non Unital Channels. The paragraph immediately before Conjecture One explicitly leaves the parameter implication unproved. The three hypotheses are in Equation Six on page 3 and the two bounds are in Equation Thirty-Eight of Theorem Three on page 12.",
         "path": "README.md",
-        "prior_credit": "Mukherjee and Ganguly give the two sufficient bounds in Theorem 3 and leave their implication from Eq. (6) unproved in v1. TrureTuring proves that algebraic implication for every real triple in D5.S3.Quantum.QuantumChannels.NonUnitalNetworkConditionImplication.result at 60e05b8f00446405fcf3d4251896a4c004852ef7. The channel conclusion uses the paper’s Theorem 3.",
-        "revision": "3665895cb52f32e041b0edaeae17a6120b3cf029",
-        "sha256": "be551d391544c7ec77d59dc507f9b5192212462f871428f3c7c3ff006e229e14"
+        "prior_credit": "Kaushiki Mukherjee and Nirman Ganguly state the unproved parameter implication immediately before Conjecture One and prove the linear-network criterion in Theorem Three. The cited fixed Trureturing formalization proves that the three constraints imply both bounds for all real triples. The channel application uses Theorem Three of the preprint.",
+        "revision": "7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
+        "sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d"
       },
       "state": "preparing",
       "target_digest": "b53db9f15ebac410871604b09e7ed596fa51ae96dc03bfea32189bed8aa84be3"
