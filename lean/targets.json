@@ -24,6 +24,30 @@
           "value": "第六式的参数约束蕴含第三十八式的两条界。对文中指定的信道族，在该线性网络中，若信道至少使用一次且至多使用信源数的两倍，定理三表明输出关联满足第十一式的不等式。"
         }
       },
+      "review": {
+        "boundary_cases": "All inequalities in the hypotheses and conclusion are non-strict. The real domain includes zero translation and both signs of each coordinate.",
+        "correspondence": {
+          "conclusion": "The two inequalities of Equation Thirty-Eight are joined by conjunction. They give a quadratic bound and a quartic bound, each with right-hand side one.",
+          "correspondence": "The hypotheses all precede the conjunction in the implication. Each parameter, absolute value, exponent, factor, and inequality matches the frozen statement and the paper.",
+          "definitions": "The three real parameters are the scalar translation and the first and third diagonal entries of the matrix in Equation Five. Absolute values and powers are the usual real operations.",
+          "hypotheses": "The three hypotheses are the three non-strict inequalities in Equation Six. They bound the first diagonal magnitude, the sum of magnitudes, and the sum of squares.",
+          "reviewer": "site-review-yICnMwrUP30lv0qGZOMvKpgc7SSMTx4LXHlcs3ua69E",
+          "scope": "The target formalizes the original authors’ parameter question. Theorem Three of the paper gives the channel statement relative to Equation Eleven in its linear network with a positive number of uses up to twice the source count.",
+          "source_statement": "The authors explicitly leave the implication from the parameter region in Equation Six to both bounds in Equation Thirty-Eight unproved in the Examples paragraph before Conjecture One."
+        },
+        "dependencies": "The target uses the ordinary real operations supplied by Mathlib. The cited fixed Trureturing declaration supplies the proof of the complete parameter implication.",
+        "domains": "The real quantifier ranges over the translation and the first and third real diagonal parameters of the scalar comparison in the source.",
+        "evidence": {
+          "audit_sha256": "07c938c92f4626450ac04cf95463be7eed8588e273044b26af2d4ae4ca3f2a5f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cdd0681ddcf468d5715bf3b89083d79f271b810c993421795faaa1ac3804c910"
+        },
+        "nonvacuity": "Setting every coordinate to zero gives an admissible triple. The paper also exhibits the positive triple with each coordinate one fifth.",
+        "preparer": "site-publication-7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
+        "reviewer": "site-review-yICnMwrUP30lv0qGZOMvKpgc7SSMTx4LXHlcs3ua69E",
+        "source_sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d",
+        "target_digest": "b53db9f15ebac410871604b09e7ed596fa51ae96dc03bfea32189bed8aa84be3"
+      },
       "source": {
         "authors": [
           "Kaushiki Mukherjee",
@@ -35,7 +59,7 @@
         "revision": "7b1efa42ab6ad2b0714202313f6f7ece2bf8d89c",
         "sha256": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b53db9f15ebac410871604b09e7ed596fa51ae96dc03bfea32189bed8aa84be3"
     }
   }

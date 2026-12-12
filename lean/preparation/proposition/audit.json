@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The real domain admits zero translation and negative parameters, and the hypotheses preserve all equality cases of the scalar comparison.",
+      "clause": "real-parameters",
+      "conclusion": "For each admissible triple the target requires both of the two bounds displayed in Equation Thirty-Eight.",
+      "definitions": "The translation is the final row entry of the first column, and the other two coordinates are the first and third diagonal entries of the Bloch block in Equation Five.",
+      "dependencies": "The meaning of the coordinates comes from Equations Four and Five. The real operations and universe of the target are supplied by Mathlib.",
+      "hypotheses": "Three implications impose the constraints that define the region considered in the paragraph before Conjecture One.",
+      "nonvacuity": "The paper gives a member with all three coordinates one fifth. Direct substitution gives a first magnitude of one fifth, a sum of magnitudes of two fifths, and a sum of squares of two twenty-fifths.",
+      "quantifiers": "The binder quantifies universally over all real values of the translation and the first and third diagonal entries before imposing the constraints.",
+      "scope_and_credit": "Mukherjee and Ganguly leave the scalar comparison for the stated parameter region unproved. The fixed Trureturing declaration covers every real triple in that region.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every comparison uses less than or equal to. With zero translation, first diagonal zero, and third diagonal one, the last two hypotheses attain equality.",
+      "clause": "three-constraints",
+      "conclusion": "The three premises point from Equation Six to the conjunction of the two inequalities in Equation Thirty-Eight.",
+      "definitions": "The bounds use real absolute value. In the third inequality the entire difference between one and the magnitude of the third diagonal coordinate is squared.",
+      "dependencies": "Equation Five explains the parameter names and Equation Six supplies all three constraints of the scalar question.",
+      "hypotheses": "Equation Six bounds the magnitude of the first diagonal entry by one and the sum of the third diagonal magnitude and the translation magnitude by one. It bounds the sum of the first diagonal square and translation square by the square of the difference just described.",
+      "nonvacuity": "The zero triple satisfies every premise. The triple with zero translation, first diagonal one, and third diagonal zero also satisfies every premise.",
+      "quantifiers": "The three inequalities constrain the same arbitrary real triple and enter as consecutive premises of the implication.",
+      "scope_and_credit": "The preprint cites prior work for the necessary channel constraints. Mukherjee and Ganguly identify the implication from these constraints to the two network bounds.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inequality is non-strict. Zero translation, first diagonal one, and third diagonal zero give equality within the hypotheses.",
+      "clause": "quadratic-bound",
+      "conclusion": "The exact quadratic sum on the first line of Equation Thirty-Eight is at most one and appears as the left conjunct.",
+      "definitions": "The translation and third diagonal magnitudes are added before taking the square. The square of the first diagonal parameter is then added.",
+      "dependencies": "The first line of Equation Thirty-Eight supplies this bound and Theorem Three uses the two bounds together in the linear network.",
+      "hypotheses": "The quadratic bound is under all three constraints from Equation Six, with their original non-strict comparison signs.",
+      "nonvacuity": "The zero triple gives zero for the quadratic sum and satisfies all three hypotheses.",
+      "quantifiers": "This is the first conjunct for every real triple satisfying the three hypotheses in the preceding implications.",
+      "scope_and_credit": "Mukherjee and Ganguly state the bound in Theorem Three and leave the parameter implication unproved before Conjecture One. The fixed Trureturing theorem establishes this conjunct.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The non-strict bound includes equality. Zero translation, first diagonal zero, and third diagonal one yield an admissible equality case.",
+      "clause": "quartic-bound",
+      "conclusion": "The quartic sum has the same coefficient, powers, parentheses, and right-hand side one as the second line of Equation Thirty-Eight.",
+      "definitions": "The three summands are twice the product of the squared translation and squared first diagonal entry, the fourth power of the first diagonal entry, and the fourth power of the sum of the translation and third diagonal magnitudes.",
+      "dependencies": "The second line of Equation Thirty-Eight supplies the formula. The fixed Trureturing declaration proves the entire conjunction in the frozen proposition.",
+      "hypotheses": "All three original constraints apply to the quartic expression. It is a joint conclusion alongside the quadratic bound.",
+      "nonvacuity": "On the zero triple the three hypotheses hold and each of the three summands of the quartic expression is zero.",
+      "quantifiers": "The right conjunct concerns the same arbitrary real triple as the quadratic bound and retains all three premises.",
+      "scope_and_credit": "The preprint supplies the quartic test in Theorem Three and leaves its derivation from Equation Six open in the Examples paragraph. The cited formal statement settles that derivation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cdd0681ddcf468d5715bf3b89083d79f271b810c993421795faaa1ac3804c910",
+  "repository": "lean4human/L4H-20261210-041611-1A49-non-unital-network-bounds",
+  "reviewer_operation": "site-review-yICnMwrUP30lv0qGZOMvKpgc7SSMTx4LXHlcs3ua69E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Examples paragraph immediately before Conjecture One explicitly leaves open the scalar implication from Equation Six to Equation Thirty-Eight. Equation Five identifies the real parameters, and Section Four B defines the parameter set for comparison by Equation Six. The four anchored clauses cover the real quantifier, all three non-strict assumptions, and both required bounds in their original implication direction. The separate channel application in Theorem Three concerns the linear network inequality in Equation Eleven.",
+  "source_digest": "627278dc5308fcfe46f9f3a8ac46382c65faa843fb7d327c4f1f584ff0290e8d",
+  "target_id": "proposition"
+}
